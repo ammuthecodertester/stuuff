@@ -1,6 +1,3 @@
-# stuuff
-stuff
-# hello i am new can anyone help?
 <!DOCTYPE html>
 <html lang="en">
 <head>
